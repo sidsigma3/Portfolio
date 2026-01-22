@@ -8,8 +8,8 @@ const _spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: '--font-head
 const _inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Alex Chen | Creative Developer',
-  description: 'Portfolio of Alex Chen - Creative Developer crafting digital experiences',
+  title: 'Sidhanta Pradhan | Full-Stack Developer',
+  description: 'Portfolio of Sidhanta Pradhan - Full-Stack Developer crafting digital experiences',
   generator: 'v0.app',
   icons: {
     icon: [

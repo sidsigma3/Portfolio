@@ -6,8 +6,8 @@ import { TextReveal } from "@/components/text-reveal"
 import { Marquee } from "@/components/marquee"
 
 const skills = [
-  "React", "Next.js", "TypeScript", "Three.js", "WebGL", "GSAP", 
-  "Framer Motion", "Tailwind CSS", "Node.js", "Figma"
+  "React", "Next.js", "TypeScript", "Node.js", "Machine Learning", "Python", 
+  "Framer Motion", "Tailwind CSS", "MySql", "Figma" , "Vercel" , "Hostinger"
 ]
 
 export function AboutSection() {
@@ -60,7 +60,7 @@ export function AboutSection() {
               transition={{ delay: 0.3, duration: 0.5 }}
               viewport={{ once: true }}
             >
-              <div className="text-4xl font-mono font-bold text-primary">5+</div>
+              <div className="text-4xl font-mono font-bold text-primary">2+</div>
               <div className="text-sm text-muted-foreground">Years Experience</div>
             </motion.div>
           </motion.div>
@@ -90,9 +90,9 @@ export function AboutSection() {
                 transition={{ delay: 0.2, duration: 0.5 }}
                 viewport={{ once: true }}
               >
-                {"I'm"} a creative developer based in San Francisco, passionate about building 
-                immersive web experiences that push the boundaries of {"what's"} possible 
-                on the web.
+                {"I'm"} Full-stack developer with hands-on experience building scalable web and mobile applications across e-commerce, healthcare, AI,
+                and fintech domains. Skilled in React, Node.js, Python, MySQL, and API integrations, with a strong focus on clean architecture,
+                automation, and performance. 
               </motion.p>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
@@ -100,9 +100,9 @@ export function AboutSection() {
                 transition={{ delay: 0.3, duration: 0.5 }}
                 viewport={{ once: true }}
               >
-                With a background in both design and development, I bridge the gap 
-                between aesthetics and functionality, creating products that not only 
-                look beautiful but perform exceptionally.
+                Experienced in developing AI-driven systems using Vision APIs, LLMs, and real-time trading
+                platforms with live market data. Known for delivering end-to-end solutions—from frontend interfaces to backend logic, databases,
+                anddeployment.
               </motion.p>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}

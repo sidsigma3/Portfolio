@@ -47,7 +47,7 @@ export function Navigation() {
               whileHover={{ scale: 1.05 }}
               data-cursor-hover
             >
-              AC<span className="text-primary">.</span>
+              SP<span className="text-primary">.</span>
             </motion.a>
 
             {/* Desktop Navigation */}

@@ -14,7 +14,7 @@ export function Footer() {
             viewport={{ once: true }}
           >
             <p className="text-muted-foreground font-mono text-sm">
-              © 2026 Alex Chen. All rights reserved.
+              © 2026 Sidhanta Pradhan. All rights reserved.
             </p>
           </motion.div>
 
@@ -30,7 +30,7 @@ export function Footer() {
             </span>
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span className="text-sm text-muted-foreground font-mono">San Francisco, CA</span>
+              <span className="text-sm text-muted-foreground font-mono">Bhubaneswar, India</span>
             </div>
           </motion.div>
         </div>
