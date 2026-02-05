@@ -6,26 +6,33 @@ import { TextReveal } from "@/components/text-reveal"
 
 const projects = [
   {
-    title: "Stellar Finance",
-    category: "Web Application / Fintech",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    title: "India Pulse – Geolocation News Platform",
+    category: "Full-Stack / Maps / Data Visualization",
+    image: "/pulse-pic.png",
+    link: "https://india-pulse-front.vercel.app/",
+  },
+
+   {
+    title: "Collaborative Filtering Movie Recommender",
+    category: "Machine Learning / Recommendation Engine",
+    image: "/movie-pic.png",
+    link:"https://movie-recommend-frontend-two.vercel.app/"
   },
   {
-    title: "Nomad Travel",
-    category: "E-commerce / Travel",
-    image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&h=600&fit=crop",
+    title: "Private Memory Chat Application",
+    category: "System Design / Privacy-Focused Architecture",
+    image: "/chat-app.png",
+     link:"https://movie-recommend-frontend-two.vercel.app/"
   },
+ 
   {
-    title: "Neural Studio",
-    category: "Creative Platform / AI",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop",
-  },
-  {
-    title: "Echo Music",
-    category: "Music Streaming / Entertainment",
-    image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
+    title: "Hobby-Based Career Recommendation System",
+    category: "AI / Decision Systems",
+    image: "/career-recommend.png",
+     link:"https://movie-recommend-frontend-two.vercel.app/"
   },
 ]
+
 
 export function ProjectsSection() {
   return (
@@ -66,6 +73,7 @@ export function ProjectsSection() {
               category={project.category}
               image={project.image}
               index={index}
+              link={project.link}
             />
           ))}
         </div>

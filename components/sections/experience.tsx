@@ -5,25 +5,36 @@ import { TextReveal } from "@/components/text-reveal"
 
 const experiences = [
   {
-    period: "2023 — Present",
-    role: "Senior Creative Developer",
-    company: "Studio Zero",
-    description: "Leading development of award-winning digital experiences for global brands. Specializing in WebGL, 3D graphics, and interactive storytelling.",
-    skills: ["React", "Three.js", "WebGL", "GSAP"],
+    period: "Sep 2025 — Dec 2025",
+    role: "Backend Developer",
+    company: "Medikhata · Startup / Freelance · Remote",
+    description:
+      "Engineered the complete backend for an AI-powered health platform that analyzes prescriptions and lab reports to deliver actionable health insights, reminders, and chatbot assistance.",
+    skills: ["Node.js", "Python", "MySQL", "Firebase", "Vision API", "Gemini API"],
   },
   {
-    period: "2021 — 2023",
-    role: "Full Stack Developer",
-    company: "Vercel",
-    description: "Built and scaled developer tools and infrastructure. Contributed to open-source projects and helped shape the future of web development.",
-    skills: ["Next.js", "TypeScript", "Node.js", "Edge Functions"],
-  },
-  {
-    period: "2019 — 2021",
+    period: "Nov 2024 — July 2025",
     role: "Frontend Developer",
-    company: "Spotify",
-    description: "Developed new features for the web player and internal tools. Focused on performance optimization and accessibility.",
-    skills: ["React", "Redux", "GraphQL", "CSS-in-JS"],
+    company: "Ink N Dyes · Startup / Freelance · Remote",
+    description:
+      "Developed a full-scale e-commerce platform for the yarn industry with advanced product customization, admin dashboards, and mobile applications, improving operational workflow and order management.",
+    skills: ["React.js", "React Native", "MySQL", "Postman", "REST APIs"],
+  },
+  {
+    period: "Oct 2024 — Nov 2024",
+    role: "Full-Stack Developer",
+    company: "Mediprobe Health Care · Startup / Freelance · Remote",
+    description:
+      "Built a healthcare sales analytics system with real-time dashboards, secure APIs, and structured databases to track team performance and enable data-driven decision making.",
+    skills: ["React.js", "Node.js", "MySQL", "JWT", "API Development"],
+  },
+  {
+    period: "July 2024 — Nov 2024",
+    role: "Full-Stack Developer",
+    company: "Stock Angel · Startup / Freelance · Remote",
+    description:
+      "Created an end-to-end algorithmic trading platform supporting strategy development, backtesting, live execution, and advanced market analytics with real-time broker integrations.",
+    skills: ["React.js", "Node.js", "Python", "WebSocket", "Kite API"],
   },
 ]
 
@@ -41,6 +52,7 @@ export function ExperienceSection() {
           >
             Experience
           </motion.span>
+
           <h2 className="text-4xl md:text-6xl font-mono font-bold">
             <TextReveal>Where I Have Worked</TextReveal>
           </h2>
@@ -61,14 +73,17 @@ export function ExperienceSection() {
                 <div className="text-muted-foreground font-mono text-sm">
                   {exp.period}
                 </div>
+
                 <div>
                   <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
                     <div>
                       <h3 className="text-2xl font-mono font-semibold text-foreground group-hover:text-primary transition-colors">
                         {exp.role}
                       </h3>
+
                       <p className="text-muted-foreground">{exp.company}</p>
                     </div>
+
                     <motion.div
                       className="hidden md:flex w-12 h-12 rounded-full border border-border items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
                       whileHover={{ scale: 1.1 }}
@@ -78,9 +93,11 @@ export function ExperienceSection() {
                       </svg>
                     </motion.div>
                   </div>
+
                   <p className="text-muted-foreground mb-6 max-w-2xl">
                     {exp.description}
                   </p>
+
                   <div className="flex flex-wrap gap-2">
                     {exp.skills.map((skill) => (
                       <span

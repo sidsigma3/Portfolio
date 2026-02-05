@@ -6,8 +6,8 @@ import { TextReveal, CharReveal } from "@/components/text-reveal"
 import { MagneticButton } from "@/components/magnetic-button"
 
 const socials = [
-  { name: "GitHub", href: "#" },
-  { name: "LinkedIn", href: "#" },
+  { name: "GitHub", href: "https://github.com/sidsigma3" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/sidhantpradhan" },
   { name: "Twitter", href: "#" },
   { name: "Dribbble", href: "#" },
 ]

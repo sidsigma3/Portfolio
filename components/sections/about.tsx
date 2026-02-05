@@ -47,7 +47,7 @@ export function AboutSection() {
                   animate={{ rotate: [0, 5, -5, 0] }}
                   transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
                 >
-                  <img src="/profile.jpeg" alt="Profile" className="w-full h-full object-cover" />
+                  <img src="/dp.jpeg" alt="Profile" className="w-full h-full object-cover" />
                 </motion.div>
               </div>
             </div>
