@@ -49,10 +49,10 @@ export function HeroSection() {
       </div>
 
       <motion.div 
-        className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center"
+        className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col-reverse md:flex-row items-center"
         style={{ y, opacity, scale }}
       >
-        <div className="w-full md:w-1/2 text-left pt-20 md:pt-0 relative z-10">
+        <div className="w-full md:w-1/2 text-center md:text-left pt-8 md:pt-0 relative z-10 flex flex-col items-center md:items-start">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -85,7 +85,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.2 }}
-          className="flex flex-col sm:flex-row items-start gap-4"
+          className="flex flex-col sm:flex-row items-center md:items-start gap-4"
         >
           <MagneticButton>View Projects</MagneticButton>
           <MagneticButton className="bg-transparent border border-border text-foreground hover:text-primary-foreground">
@@ -95,8 +95,8 @@ export function HeroSection() {
         </div>
 
         {/* Right side robot container */}
-        <div className="w-full md:w-1/2 h-[350px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mt-8 md:mt-0">
-          <div className="absolute inset-0 scale-[1.2] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-0 md:translate-y-8">
+        <div className="w-full md:w-1/2 h-[400px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mb-8 md:mb-0">
+          <div className="absolute inset-0 scale-[1.3] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-6 md:translate-y-8">
             <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
           </div>
         </div>
