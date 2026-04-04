@@ -95,8 +95,9 @@ export function HeroSection() {
         </div>
 
         {/* Right side robot container */}
-        <div className="w-full md:w-1/2 h-[400px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mb-8 md:mb-0">
-          <div className="absolute inset-0 scale-[1.3] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-6 md:translate-y-8">
+        <div className="w-full md:w-1/2 h-[400px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mb-0 md:mb-0 overflow-hidden">
+          {/* Clip Spline's built-with watermark (sits at very bottom of canvas) */}
+          <div className="absolute inset-0 bottom-[-40px] scale-[1.25] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-0 md:translate-y-4">
             <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
           </div>
         </div>

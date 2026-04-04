@@ -143,3 +143,8 @@
 .animate-shimmer {
   animation: shimmer 8s ease-in-out infinite;
 }
+
+/* Hide Spline Logos */
+#logo { display: none !important; }
+a[href*="spline.design"] { display: none !important; }
+
