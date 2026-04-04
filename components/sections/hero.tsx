@@ -94,9 +94,9 @@ export function HeroSection() {
         </motion.div>
         </div>
 
-        {/* Right side robot container (Desktop) */}
-        <div className="hidden md:block w-full md:w-1/2 h-[600px] relative z-20 pointer-events-auto">
-          <div className="absolute inset-0 scale-[1.3] translate-x-12 translate-y-8">
+        {/* Right side robot container */}
+        <div className="w-full md:w-1/2 h-[350px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mt-8 md:mt-0">
+          <div className="absolute inset-0 scale-[1.2] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-0 md:translate-y-8">
             <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
           </div>
         </div>
