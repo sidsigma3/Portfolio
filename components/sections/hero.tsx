@@ -21,9 +21,6 @@ export function HeroSection() {
     <section ref={ref} className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Animated background grid */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
-        </div>
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(rgba(115,200,175,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(115,200,175,0.03)_1px,transparent_1px)] bg-[size:100px_100px]" />
         <motion.div
           className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-primary/5 blur-3xl"
@@ -97,8 +94,12 @@ export function HeroSection() {
         </motion.div>
         </div>
 
-        {/* Right side spacer for robot (Desktop) */}
-        <div className="hidden md:block w-full md:w-1/2 h-[500px]" />
+        {/* Right side robot container (Desktop) */}
+        <div className="hidden md:block w-full md:w-1/2 h-[600px] relative pointer-events-auto">
+          <div className="absolute inset-0 scale-[1.3] translate-x-12 translate-y-8">
+            <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
+          </div>
+        </div>
 
         {/* Scroll indicator */}
         <motion.div
