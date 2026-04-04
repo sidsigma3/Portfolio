@@ -4,6 +4,7 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import { CharReveal, TextReveal } from "@/components/text-reveal"
 import { MagneticButton } from "@/components/magnetic-button"
+import Spline from '@splinetool/react-spline'
 
 export function HeroSection() {
   const ref = useRef(null)
@@ -20,7 +21,10 @@ export function HeroSection() {
     <section ref={ref} className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Animated background grid */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(115,200,175,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(115,200,175,0.03)_1px,transparent_1px)] bg-[size:100px_100px]" />
+        <div className="absolute inset-0 z-0">
+          <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
+        </div>
+        <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(rgba(115,200,175,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(115,200,175,0.03)_1px,transparent_1px)] bg-[size:100px_100px]" />
         <motion.div
           className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-primary/5 blur-3xl"
           animate={{
