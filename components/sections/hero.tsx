@@ -52,9 +52,10 @@ export function HeroSection() {
       </div>
 
       <motion.div 
-        className="relative z-10 text-center px-6 max-w-6xl mx-auto"
+        className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center"
         style={{ y, opacity, scale }}
       >
+        <div className="w-full md:w-1/2 text-left pt-20 md:pt-0">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -75,7 +76,7 @@ export function HeroSection() {
           </span>
         </h1>
 
-        <div className="max-w-2xl mx-auto mb-12">
+        <div className="max-w-xl mb-12">
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
             <TextReveal delay={0.8}>
               I craft immersive digital experiences that blur the line between design and technology. Specializing in interactive web applications and creative coding.
@@ -87,13 +88,17 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.2 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+          className="flex flex-col sm:flex-row items-start gap-4"
         >
           <MagneticButton>View Projects</MagneticButton>
           <MagneticButton className="bg-transparent border border-border text-foreground hover:text-primary-foreground">
             Get in Touch
           </MagneticButton>
         </motion.div>
+        </div>
+
+        {/* Right side spacer for robot (Desktop) */}
+        <div className="hidden md:block w-full md:w-1/2 h-[500px]" />
 
         {/* Scroll indicator */}
         <motion.div
