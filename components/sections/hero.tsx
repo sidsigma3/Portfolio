@@ -52,7 +52,7 @@ export function HeroSection() {
         className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center"
         style={{ y, opacity, scale }}
       >
-        <div className="w-full md:w-1/2 text-left pt-20 md:pt-0">
+        <div className="w-full md:w-1/2 text-left pt-20 md:pt-0 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -95,7 +95,7 @@ export function HeroSection() {
         </div>
 
         {/* Right side robot container (Desktop) */}
-        <div className="hidden md:block w-full md:w-1/2 h-[600px] relative pointer-events-auto">
+        <div className="hidden md:block w-full md:w-1/2 h-[600px] relative z-20 pointer-events-auto">
           <div className="absolute inset-0 scale-[1.3] translate-x-12 translate-y-8">
             <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
           </div>
