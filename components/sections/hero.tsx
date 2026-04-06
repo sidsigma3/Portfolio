@@ -62,7 +62,7 @@ export function HeroSection() {
         className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col-reverse md:flex-row items-center will-change-transform"
         style={{ y, opacity, scale }}
       >
-        <div className="w-full md:w-1/2 text-center md:text-left pt-8 md:pt-0 relative z-10 flex flex-col items-center md:items-start">
+        <div className="w-full md:w-1/2 text-center md:text-left pt-8 md:pt-0 relative z-0 flex flex-col items-center md:items-start">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -105,7 +105,7 @@ export function HeroSection() {
         </div>
 
         {/* Right side robot container */}
-        <div className="w-full md:w-1/2 h-[450px] sm:h-[500px] md:h-[650px] relative z-20 pointer-events-auto mb-0 md:mb-0 overflow-hidden will-change-transform">
+        <div className="w-full md:w-1/2 h-[450px] sm:h-[500px] md:h-[650px] relative z-20 pointer-events-auto mb-0 md:mb-0 transform-gpu">
           {/* Clip Spline's built-with watermark */}
           <div className="absolute inset-0 bottom-[-40px] scale-[1.1] md:scale-[1.2] translate-x-0 md:translate-x-4 translate-y-0 md:translate-y-2">
             <Suspense fallback={
