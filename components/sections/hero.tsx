@@ -18,6 +18,15 @@ export function HeroSection() {
   const opacity = useTransform(scrollYProgress, [0, 0.5], [1, 0])
   const scale = useTransform(scrollYProgress, [0, 0.5], [1, 0.8])
 
+  function onLoad(spline: any) {
+    // You can change the background text here dynamically!
+    // The object name in this scene is usually 'NEXBOT' or 'Text'
+    const obj = spline.findObjectByName('NEXBOT') || spline.findObjectByName('Text')
+    if (obj) {
+      obj.text = "SIDHANT" // <--- CHANGE THIS TO YOUR DESIRED TEXT
+    }
+  }
+
   return (
     <section ref={ref} className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Animated background grid */}
@@ -104,7 +113,10 @@ export function HeroSection() {
                 <div className="w-12 h-12 border-4 border-primary/20 border-t-primary rounded-full animate-spin" />
               </div>
             }>
-              <Spline scene="https://prod.spline.design/PH9TsA-kkhyIIR9t/scene.splinecode" />
+              <Spline 
+                scene="https://prod.spline.design/PH9TsA-kkhyIIR9t/scene.splinecode" 
+                onLoad={onLoad}
+              />
             </Suspense>
           </div>
         </div>
