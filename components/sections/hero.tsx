@@ -1,10 +1,11 @@
 "use client"
 
-import { useRef } from "react"
+import { useRef, lazy, Suspense } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import { CharReveal, TextReveal } from "@/components/text-reveal"
 import { MagneticButton } from "@/components/magnetic-button"
-import Spline from '@splinetool/react-spline'
+
+const Spline = lazy(() => import('@splinetool/react-spline'))
 
 export function HeroSection() {
   const ref = useRef(null)
@@ -23,33 +24,33 @@ export function HeroSection() {
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(rgba(115,200,175,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(115,200,175,0.03)_1px,transparent_1px)] bg-[size:100px_100px]" />
         <motion.div
-          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-primary/5 blur-3xl"
+          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-primary/5 blur-2xl"
           animate={{
-            scale: [1, 1.2, 1],
-            opacity: [0.3, 0.5, 0.3],
+            scale: [1, 1.1, 1],
+            opacity: [0.2, 0.3, 0.2],
+          }}
+          transition={{
+            duration: 10,
+            repeat: Infinity,
+            ease: "linear",
+          }}
+        />
+        <motion.div
+          className="absolute bottom-1/4 right-1/4 w-64 h-64 rounded-full bg-primary/10 blur-2xl"
+          animate={{
+            scale: [1.1, 1, 1.1],
+            opacity: [0.3, 0.2, 0.3],
           }}
           transition={{
             duration: 8,
             repeat: Infinity,
-            ease: "easeInOut",
-          }}
-        />
-        <motion.div
-          className="absolute bottom-1/4 right-1/4 w-64 h-64 rounded-full bg-primary/10 blur-3xl"
-          animate={{
-            scale: [1.2, 1, 1.2],
-            opacity: [0.5, 0.3, 0.5],
-          }}
-          transition={{
-            duration: 6,
-            repeat: Infinity,
-            ease: "easeInOut",
+            ease: "linear",
           }}
         />
       </div>
 
       <motion.div 
-        className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col-reverse md:flex-row items-center"
+        className="relative z-10 px-6 max-w-7xl mx-auto w-full flex flex-col-reverse md:flex-row items-center will-change-transform"
         style={{ y, opacity, scale }}
       >
         <div className="w-full md:w-1/2 text-center md:text-left pt-8 md:pt-0 relative z-10 flex flex-col items-center md:items-start">
@@ -95,10 +96,16 @@ export function HeroSection() {
         </div>
 
         {/* Right side robot container */}
-        <div className="w-full md:w-1/2 h-[400px] sm:h-[450px] md:h-[600px] relative z-20 pointer-events-auto mb-0 md:mb-0 overflow-hidden">
-          {/* Clip Spline's built-with watermark (sits at very bottom of canvas) */}
-          <div className="absolute inset-0 bottom-[-40px] scale-[1.25] md:scale-[1.3] translate-x-0 md:translate-x-12 translate-y-0 md:translate-y-4">
-            <Spline scene="https://prod.spline.design/a6xJSnLSIhGripao/scene.splinecode" />
+        <div className="w-full md:w-1/2 h-[450px] sm:h-[500px] md:h-[650px] relative z-20 pointer-events-auto mb-0 md:mb-0 overflow-hidden will-change-transform">
+          {/* Clip Spline's built-with watermark */}
+          <div className="absolute inset-0 bottom-[-40px] scale-[1.1] md:scale-[1.2] translate-x-0 md:translate-x-4 translate-y-0 md:translate-y-2">
+            <Suspense fallback={
+              <div className="w-full h-full flex items-center justify-center">
+                <div className="w-12 h-12 border-4 border-primary/20 border-t-primary rounded-full animate-spin" />
+              </div>
+            }>
+              <Spline scene="https://prod.spline.design/PH9TsA-kkhyIIR9t/scene.splinecode" />
+            </Suspense>
           </div>
         </div>
 
